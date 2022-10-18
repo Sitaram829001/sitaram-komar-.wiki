@@ -1,0 +1,9 @@
+B<>2s
+0s
+Run actions/checkout@v3
+Syncing repository: Sitaram829001/sitaram-komar-
+Getting Git version info
+Temporarily overriding HOME='/home/runner/work/_temp/ad5ebf9b-7749-4fe8-8e58-b4f256999c82' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+/usr/bin/git config --global --add safe.directory /home/runner/work/sitaram-komar-/sitaram-komar-
+Deleting the contents of '/home/runner/work/sitaram-komar-/sitaram-
